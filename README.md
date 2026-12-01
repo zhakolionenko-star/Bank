@@ -21,3 +21,4 @@ psql -U postgres -d banking -f 01_schema_and_data.sql
 psql -U postgres -d banking -f 02_queries.sql
 ```
 "# Bank" 
+"# zhako" 
